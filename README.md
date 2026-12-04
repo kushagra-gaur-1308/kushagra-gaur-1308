@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="github-profile-banner.png" width="100%" alt="Kushagra Gaur GitHub Profile Banner"/>
+</p>
 <h1 align="center">Hi 👋, I'm Kushagra Gaur</h1>
 
 <h3 align="center">
