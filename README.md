@@ -1,18 +1,7 @@
 <p align="center">
   <img src="github-profile-banner.png" width="100%" alt="Kushagra Gaur GitHub Profile Banner"/>
 </p>
-<h1 align="center">Hi 👋, I'm Kushagra Gaur</h1>
 
-<h3 align="center">
-B.Tech CSE (AI & ML) | AI/ML Enthusiast | Software Developer
-</h3>
-
-<p align="center">
-I enjoy building intelligent applications that combine Artificial Intelligence,
-Machine Learning and Software Development to solve real-world problems.
-</p>
-
----
 
 ## 👨‍💻 About Me
 
